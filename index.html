@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tanques - Juego</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Batalla de Tanques</h1>
+    <div class="controls">
+      <button id="mode-1p">1 Jugador vs Bot</button>
+      <button id="mode-2p">2 Jugadores</button>
+      <button id="restart">Reiniciar</button>
+      <div class="score">
+        <span id="score1">Jugador 1: 0</span>
+        <span id="score2">Jugador 2/Bot: 0</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="game" width="800" height="600"></canvas>
+    <aside class="legend">
+      <h3>Controles</h3>
+      <p><b>Jugador 1: W A S D — Espacio: disparo</p>
+      <p><b>Jugador 2:</b> Flechas — Enter: disparo</p>
+      <p>Objetivo: destruir al otro tanque.</p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
